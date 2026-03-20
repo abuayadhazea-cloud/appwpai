@@ -1,0 +1,2 @@
+# appwpai
+app ai wp
